@@ -1,0 +1,18 @@
+{
+  "name": "screens-playlists-system",
+  "version": "1.0.0",
+  "description": "Screens & Playlists Management System with Meeting Room Conflict Resolver",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && pnpm dev",
+    "dev:frontend": "cd frontend && pnpm dev",
+    "build:backend": "cd backend && pnpm build",
+    "build:frontend": "cd frontend && pnpm build",
+    "seed": "cd backend && pnpm seed",
+    "test:resolver": "cd meeting-room-resolver && pnpm test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+
